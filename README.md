@@ -22,7 +22,7 @@ A vibe-coded learning game built for my daughter, based on her developmental rea
 ### AI Agent Trip Planning — Tokyo
 Using Muse AI to plan a family trip for five, starting with saved social media recommendations.
 
-**Exploring:** Consumer AI agents · Context integration · Multi-tool workflows · Evaluation
+**Exploring:** Consumer AI agents · Context engineering · Multi-tool workflows · Evaluation
 
 [Read the project](https://github.com/khui93/ai-agent-trip-planning)
 
