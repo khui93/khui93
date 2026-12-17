@@ -1,14 +1,14 @@
 ## Hi there. 👋 I am Kelly
 
-I am a product manager in tech with a background in platform product, compliance and data. 
+I am a product manager in tech with a background in platform products, compliance and data. 
 
-Personally, I am a mum juggling family life, every day operations and endless life admin.
+Personally, I am a mum juggling family life, everyday operations and endless life admin.
 
 My little secret? **I genuinely enjoy organizing things and building systems that make life easier.** AI has made it easier for me to turn ideas into tools, automate workflows and experiment with solutions to real problems. 
 
-But i am not interested in using AI just for the sake of it. I am particular curious about what actually delivers value, what's easy enough to adopt, and whether the benefits outweigh the effort of building, using and maintaining it. 
+But I am not interested in using AI just for the sake of it. I'm particularly curious about what actually delivers value, what's easy enough to adopt, and whether the benefits outweigh the effort of building, using and maintaining it. 
 
-This GitＨub is where i document what I build, test, evaluate and take away from the journey. 
+This GitＨub is where I document what I build, test, evaluate and learn along the way. 
 
 ## Side Projects & AI Experiments
 
@@ -24,7 +24,7 @@ Using Muse AI to plan a family trip for five, starting with saved social media r
 
 **Exploring:** Consumer AI agents · Context integration · Multi-tool workflows · Evaluation
 
-[Read the project](https://github.com/khui93/free-toddler-minigame-public)
+[Read the project](https://github.com/khui93/ai-agent-trip-planning)
 
 *********
 I also share the details of experiments, results, and lessons on Substack — [My PM Journal](https://substack.com/@kellyhui).
